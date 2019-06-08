@@ -30,6 +30,21 @@ You are going to see various arguments along the way, here is the explanation to
 * * Examples: `rect(0, 0, 1, 0.5)`, `rect(0, 0, 1, 128 / 256)`, `rectX256(0, 0, 256, 128)`
 
 #
+### Constants
+#
+This feature is very new. Constants are essentialy pre-text replacements.
+
+Defining a constant is easy:
+
+`const name: value;`
+
+This example creates a constant with name `name` and a value of `value`.
+
+To paste this constant anywhere, use `$name`.
+
+(While parsing the script, constant value are going to be replaced with whatever is stored in them, and THEN the line will be parsed.
+
+#
 ### Meta-tags in DarkScript
 #
 
