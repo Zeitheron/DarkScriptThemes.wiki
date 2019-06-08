@@ -27,6 +27,7 @@ You are going to see various arguments along the way, here is the explanation to
 * * ...where `x`, `y`, `widht`, `height` - numbers with floating point. (Support for basic calculations)
 * * In case of `rectX<int>`, use the texture size that you are editing, and specify the original coordinates.
 * * * Otherwise, the `x+width` and `y+height` must be in range of (0;1]
+* * Examples: `rect(0, 0, 1, 0.5)`, `rect(0, 0, 1, 128 / 256)`, `rectX256(0, 0, 256, 128)`
 
 #
 ### Meta-tags in DarkScript
