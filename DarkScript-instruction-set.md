@@ -19,7 +19,7 @@ You are going to see various arguments along the way, here is the explanation to
 * `<string>` - a line of text; Example: `Hello World`
 * `<jstring>` - a JSON-encoded string; Example: `"Hello, \"World\""`
 * `<string array>` - a JSON array of string values; Example: `["ic2", "solarflux"]`
-* `<(any) hex>` - a hexademical value. In our language specifies a color; Example: `FFFFFF` (white color)
+* `<(any) hex>` - a hexademical value. In our language specifies a color; Example: `#FFFFFF` (white color), `0x000000` (black color)
 * `<texture predicate>` is a string with format of `namespace:path`, can start with and/or end with an asterisk (*) to allow wildcard; Example: `minecraft:textures/gui/*`, `*:textures/gui/*`
 * `<texture>` is a string with format of `namespace:path`, must be pointint to a single resource; Example: `"scalinghealth:textures/gui/hud.png"`
 * `<class range>` is a string format of `path.to.class`, can start with and/or end with an asterisk (*) to allow wildcard; Example: `ic2.core.*`
@@ -101,7 +101,7 @@ While the only required-to-run option in the entire language is `version`, we st
 ### Color
 While this is the most basic function, it is a key function of the entire DarkScript. It is used to replace a specified hex color in all included guis (we'll look into including a bit later) to another color.
 
-`color #<src hex> -> #<dst hex>;`
+`color <src hex> -> <dst hex>;`
 
 ...where <src hex> is a hex value of a source color
 
@@ -109,7 +109,7 @@ While this is the most basic function, it is a key function of the entire DarkSc
 ### Text Color
 This instruction allows to replace any specified color, like in `color` instruction, but for text.
 
-`text color #<src hex> -> #<dst hex>;`
+`text color <src hex> -> <dst hex>;`
 
 ...where <src hex> is a hex value of a source text color
 
@@ -149,7 +149,7 @@ This instruction is opposite to the previous. It blacklists a GUI for text trans
 ### Texture-specific (optionally area-bound) coloring
 This instruction allows to transform color ONLY in a certain texture, optionally in a rectangle.
 
-`in <texture> color #<src hex> -> #<dst hex>;`
+`in <texture> color <src hex> -> <dst hex>;`
 
 (for the entire texture)
 
