@@ -181,16 +181,16 @@ This instruction allows to include the specified rectangle in texture to process
 This instruction prevents a certain rectangle in a texture from being processed.
 
 `in <texture> exclude <rect>;`
-### Color fill (NYI)
+### Color fill
 This instruction allows to fill a certain rectangle with specified color in a texture.
 
 `in <texture> fill color <color hex> within <rect>;`
-### Render texture in texture (NYI)
+### Render texture in texture
 This instruction renders a source texture into destination texture from specified area to a rectangle.
 
 `from <src rect> of <src texture> render to <dst texture> within <dst rect>;`
 
-OPTIONAL: You can add `gfx:render=fancy`, `gfx:render=fast`, `gfx:aa=on` or `gfx:aa=off` to toggle properties:
+OPTIONAL: You can add `gfx:render=fancy`, `gfx:render=fast`, `gfx:aa=on` or `gfx:aa=off` (in the end of the line, before `;`) to toggle properties:
 * aa: anti-alias (in most cases doesn't affect anything)
 * render: render quality. If set to fast, will render pixelated textures. Fancy makes it interpolate pixels. Use cases: if you need to make a small texture appear bigger elsewhere, use fast method. Otherwise use fancy.
 
