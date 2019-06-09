@@ -181,6 +181,14 @@ This instruction allows to include the specified rectangle in texture to process
 This instruction prevents a certain rectangle in a texture from being processed.
 
 `in <texture> exclude <rect>;`
+### Color fill (NYI)
+This instruction allows to fill a certain rectangle with specified color in a texture.
+
+`in <texture> fill color <color hex> within <rect>;`
+### Render texture in texture (NYI)
+This instruction renders a source texture into destination texture from specified area to a rectangle.
+
+`from <src rect> of <src texture> render to <dst texture> within <dst rect>;`
 
 #
 ### Extra instructions
@@ -192,7 +200,6 @@ This instruction, if present, will include source code in the Compiled Dark Scri
 `include sources;`
 
 (NOTE: this instruction is not allowed while submitting to Script Browser)
-
 
 
 ...and that's about it! This covers all instructions in DarkScripting as of latest version of DarkThemeMod.
