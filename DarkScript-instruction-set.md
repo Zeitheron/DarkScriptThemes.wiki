@@ -10,6 +10,16 @@ Comment lines **must** start with hash tag (#).
 
 Whitespaced lines and comment lines are NOT skipped by parsed, but skipped while compiling. This means that after decompiling your script, you would see everything back in the same order, but without empty lines and comment lines.
 
+### Small note when writing your scripts: please order meta instructions in following order:
+* version
+* bid (browser id, you'll receive one after creating an issue)
+* id
+* name
+* description
+* icon
+* authors
+* dependencies
+
 #
 # Data Types
 #
