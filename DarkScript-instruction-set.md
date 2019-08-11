@@ -128,27 +128,21 @@ While this is the most basic function, it is a key function of the entire DarkSc
 
 `color <src hex> -> <dst hex>;`
 
-...where <src hex> is a hex value of a source color
+...where `<src hex>` is a hex value of a source color
 
-...where <dst hex> is a hex value of a resulting color (after transformation)
+...where `<dst hex>` is a hex value of a resulting color (after transformation)
 ### Text Color
 This instruction allows to replace any specified color, like in `color` instruction, but for text.
 
 `text color <src hex> -> <dst hex>;`
 
-...where <src hex> is a hex value of a source text color
+...where `<src hex>` is a hex value of a source text color
 
-...where <dst hex> is a hex value of a resulting text color (after transformation)
+...where `<dst hex>` is a hex value of a resulting text color (after transformation)
 ### Include
 This instruction allows you to include non-standart textures in the processing list.
 
 `include <resource predicate>;`
-
-...where **<resource predicate>** is a string with:
-* Format of `namespace:path`.
-* Can start with and/or end with an asterisk (*) to allow wildcard.
-* Example: `include minecraft:textures/gui/*;` : Includes ALL minecraft GUI textures to process list.
-* Example: `include *:textures/gui/*;` : Includes ALL GUI textures from ANY mod.
 ### Exclude
 This instruction allows you to exclude already included textures from the processing list.
 
@@ -158,19 +152,13 @@ This instruction may be a little bit confusing. This intruction force-whitelists
 
 `text transform in <class range>;`
 
-...where **<class range>** is a string with:
-* Format of `path.to.class`.
-* Can start with and/or end with an asterisk (*) to allow wildcard.
 * Example: `text transform in ic2.core.*;` : Includes IC2 GUI to text transform list.
 ### Exclude GUI
 This instruction is opposite to the previous. It blacklists a GUI for text transformer, leaving it "as-is".
 
 `prevent text transform in <class range>;`
 
-...where **<class range>** is a string with:
-* Format of `path.to.class`.
-* Can start with and/or end with an asterisk (*) to allow wildcard.
-* Example: `text transform in ic2.core.*;` : Excludes ALL IC2 GUI from text transform list.
+* Example: `prevent text transform in ic2.core.*;` : Excludes ALL IC2 GUI from text transform list.
 ### Texture-specific (optionally area-bound) coloring
 This instruction allows to transform color ONLY in a certain texture, optionally in a rectangle.
 
@@ -180,7 +168,7 @@ This instruction allows to transform color ONLY in a certain texture, optionally
 
 OR
 
-`in <rect> of <texture> color #<src hex> -> #<dst hex>;`
+`in <rect> of <texture> color <src hex> -> <dst hex>;`
 
 (for a specific rectangle in a texture)
 ### Area include
